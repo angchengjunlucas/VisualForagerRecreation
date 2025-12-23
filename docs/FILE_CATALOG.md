@@ -1,0 +1,242 @@
+# File Catalog
+
+Each entry describes one file in this repository (paths are workspace-relative).
+
+- .gitignore: Git ignore rules for the repository.
+- ClickBiasRatio.jpg: Figure asset for click bias ratio results.
+- Fig1a.png: Figure 1a image from the paper.
+- Fig1b.png: Figure 1b image from the paper.
+- Fig2.png: Figure 2 image from the paper.
+- Norm_Score.png: Figure asset for normalized score results.
+- README.md: Project overview, setup, and reproduction links.
+- docs/REPRODUCTION.md: Step-by-step guide to reproduce experiments and figures.
+- environment.yml: Conda environment definition used for experiments.
+- first-training-stage/TestLargePPOAblation.py: Stage 1 test or evaluation script (TestLargePPOAblation.py).
+- first-training-stage/TestLargePPOAblationShuffle.py: Stage 1 test or evaluation script (TestLargePPOAblationShuffle.py).
+- first-training-stage/TestLargePPOOutOfDomain.py: Stage 1 test or evaluation script (TestLargePPOOutOfDomain.py).
+- first-training-stage/TestLargePPOOutOfDomainShuffle.py: Stage 1 test or evaluation script (TestLargePPOOutOfDomainShuffle.py).
+- first-training-stage/ablationAugmentation.py: Stage 1 ablation training script (ablationAugmentation.py).
+- first-training-stage/ablationResnet.py: Stage 1 ablation training script (ablationResnet.py).
+- first-training-stage/ablationValEm.py: Stage 1 ablation training script (ablationValEm.py).
+- first-training-stage/readme.md: Stage 1 training/testing instructions.
+- first-training-stage/train.py: Stage 1 training entry point for the PPO visual forager.
+- first-training-stage/utils/config.yml: Stage 1 training configuration (YAML).
+- first-training-stage/utils/ecc_net.py: Stage 1 eccentricity network module.
+- first-training-stage/utils/ecc_pooling.py: Stage 1 eccentricity pooling/foveation utilities.
+- first-training-stage/utils/gen_ppo_memory.py: Stage 1 PPO memory buffer generation helpers.
+- first-training-stage/utils/generate_mmcovs.py: Stage 1 stimulus covariance generation utilities.
+- first-training-stage/utils/get_attentionmap.py: Stage 1 attention map generation utilities.
+- first-training-stage/utils/models/clickModelAblation.py: Stage 1 click model ablation variant.
+- first-training-stage/utils/models/gen_actor_critic.py: Stage 1 actor-critic model variant (gen_actor_critic.py).
+- first-training-stage/utils/models/gen_actor_critic10.py: Stage 1 actor-critic model variant (gen_actor_critic10.py).
+- first-training-stage/utils/models/gen_actor_critic11.py: Stage 1 actor-critic model variant (gen_actor_critic11.py).
+- first-training-stage/utils/models/gen_actor_critic12.py: Stage 1 actor-critic model variant (gen_actor_critic12.py).
+- first-training-stage/utils/models/gen_actor_critic13.py: Stage 1 actor-critic model variant (gen_actor_critic13.py).
+- first-training-stage/utils/models/gen_actor_critic14.py: Stage 1 actor-critic model variant (gen_actor_critic14.py).
+- first-training-stage/utils/models/gen_actor_critic15.py: Stage 1 actor-critic model variant (gen_actor_critic15.py).
+- first-training-stage/utils/models/gen_actor_critic16.py: Stage 1 actor-critic model variant (gen_actor_critic16.py).
+- first-training-stage/utils/models/gen_actor_critic17.py: Stage 1 actor-critic model variant (gen_actor_critic17.py).
+- first-training-stage/utils/models/gen_actor_critic18.py: Stage 1 actor-critic model variant (gen_actor_critic18.py).
+- first-training-stage/utils/models/gen_actor_critic19.py: Stage 1 actor-critic model variant (gen_actor_critic19.py).
+- first-training-stage/utils/models/gen_actor_critic2.py: Stage 1 actor-critic model variant (gen_actor_critic2.py).
+- first-training-stage/utils/models/gen_actor_critic20.py: Stage 1 actor-critic model variant (gen_actor_critic20.py).
+- first-training-stage/utils/models/gen_actor_critic3.py: Stage 1 actor-critic model variant (gen_actor_critic3.py).
+- first-training-stage/utils/models/gen_actor_critic4.py: Stage 1 actor-critic model variant (gen_actor_critic4.py).
+- first-training-stage/utils/models/gen_actor_critic5.py: Stage 1 actor-critic model variant (gen_actor_critic5.py).
+- first-training-stage/utils/models/gen_actor_critic6.py: Stage 1 actor-critic model variant (gen_actor_critic6.py).
+- first-training-stage/utils/models/gen_actor_critic7.py: Stage 1 actor-critic model variant (gen_actor_critic7.py).
+- first-training-stage/utils/models/gen_actor_critic8.py: Stage 1 actor-critic model variant (gen_actor_critic8.py).
+- first-training-stage/utils/models/gen_actor_critic9.py: Stage 1 actor-critic model variant (gen_actor_critic9.py).
+- first-training-stage/utils/models/gen_actor_critic_ablation1.py: Stage 1 actor-critic model variant (gen_actor_critic_ablation1.py).
+- first-training-stage/utils/positionalencoding2d.py: Stage 1 2D positional encoding implementation.
+- first-training-stage/visual_foraging_gym/__init__.py: Stage 1 gym package initializer.
+- first-training-stage/visual_foraging_gym/envs/HybridForagingTest.py: Stage 1 environment definition (HybridForagingTest.py).
+- first-training-stage/visual_foraging_gym/envs/HybridForagingTestFixImage.py: Stage 1 environment definition (HybridForagingTestFixImage.py).
+- first-training-stage/visual_foraging_gym/envs/LargeHybridForaging.py: Stage 1 environment definition (LargeHybridForaging.py).
+- first-training-stage/visual_foraging_gym/envs/LargeHybridForagingFixedImage.py: Stage 1 environment definition (LargeHybridForagingFixedImage.py).
+- first-training-stage/visual_foraging_gym/envs/LargeHybridForagingFixedImageTest.py: Stage 1 environment definition (LargeHybridForagingFixedImageTest.py).
+- first-training-stage/visual_foraging_gym/envs/LargeHybridForagingFixedImageUnified.py: Stage 1 environment definition (LargeHybridForagingFixedImageUnified.py).
+- first-training-stage/visual_foraging_gym/envs/LargeHybridForagingTest.py: Stage 1 environment definition (LargeHybridForagingTest.py).
+- first-training-stage/visual_foraging_gym/envs/LargeHybridForagingUnified.py: Stage 1 environment definition (LargeHybridForagingUnified.py).
+- first-training-stage/visual_foraging_gym/envs/LargeHybridForagingValueAugmentation.py: Stage 1 environment definition (LargeHybridForagingValueAugmentation.py).
+- first-training-stage/visual_foraging_gym/envs/__init__.py: Stage 1 gym package initializer.
+- first-training-stage/visual_foraging_gym/envs/env_config.yml: Stage 1 environment configuration (YAML).
+- first-training-stage/visual_foraging_gym/envs/grid_render_objects.py: Stage 1 rendering helpers for grid objects.
+- first-training-stage/visual_foraging_gym/envs/large_env_config.yml: Stage 1 environment configuration (YAML).
+- first-training-stage/visual_foraging_gym/envs/split_images.py: Stage 1 utility to split images for environment tiles.
+- human-foraging-data-analysis/README.md: Instructions for human data download and analysis.
+- human-foraging-data-analysis/all_subjects/.gitignore: Keeps empty directory placeholders in version control.
+- human-foraging-data-analysis/baselineScore.mat: MATLAB data file (baselineScore.mat).
+- human-foraging-data-analysis/chance/ID1/clickPercentage.csv: Chance baseline CSV for ID1 (clickPercentage.csv).
+- human-foraging-data-analysis/chance/ID1/onscreenPercentage.csv: Chance baseline CSV for ID1 (onscreenPercentage.csv).
+- human-foraging-data-analysis/chance/ID2/clickPercentage.csv: Chance baseline CSV for ID2 (clickPercentage.csv).
+- human-foraging-data-analysis/chance/ID2/onscreenPercentage.csv: Chance baseline CSV for ID2 (onscreenPercentage.csv).
+- human-foraging-data-analysis/chance/OOD1/clickPercentage.csv: Chance baseline CSV for OOD1 (clickPercentage.csv).
+- human-foraging-data-analysis/chance/OOD1/onscreenPercentage.csv: Chance baseline CSV for OOD1 (onscreenPercentage.csv).
+- human-foraging-data-analysis/chanceRadiusScore.mat: MATLAB data file (chanceRadiusScore.mat).
+- human-foraging-data-analysis/durationData.mat: MATLAB data file (durationData.mat).
+- human-foraging-data-analysis/fcn_getClicklist.m: MATLAB helper function (fcn_getClicklist.m).
+- human-foraging-data-analysis/fcn_getHumanbehaviour.m: MATLAB helper function (fcn_getHumanbehaviour.m).
+- human-foraging-data-analysis/fcn_getHumanscore.m: MATLAB helper function (fcn_getHumanscore.m).
+- human-foraging-data-analysis/fcn_getSaccadelist.m: MATLAB helper function (fcn_getSaccadelist.m).
+- human-foraging-data-analysis/fixation model/ID1/clickDistribution.csv: Fixation model CSV for ID1 (clickDistribution.csv).
+- human-foraging-data-analysis/fixation model/ID1/clickPercentage.csv: Fixation model CSV for ID1 (clickPercentage.csv).
+- human-foraging-data-analysis/fixation model/ID1/clickPositionX.csv: Fixation model CSV for ID1 (clickPositionX.csv).
+- human-foraging-data-analysis/fixation model/ID1/clickPositionXnoecc.csv: Fixation model CSV for ID1 (clickPositionXnoecc.csv).
+- human-foraging-data-analysis/fixation model/ID1/clickPositionY.csv: Fixation model CSV for ID1 (clickPositionY.csv).
+- human-foraging-data-analysis/fixation model/ID1/clickPositionYnoecc.csv: Fixation model CSV for ID1 (clickPositionYnoecc.csv).
+- human-foraging-data-analysis/fixation model/ID1/clickRatio.csv: Fixation model CSV for ID1 (clickRatio.csv).
+- human-foraging-data-analysis/fixation model/ID1/clickRation.csv: Fixation model CSV for ID1 (clickRation.csv).
+- human-foraging-data-analysis/fixation model/ID1/cumulativeScore.csv: Fixation model CSV for ID1 (cumulativeScore.csv).
+- human-foraging-data-analysis/fixation model/ID1/cumulativeScoreAdd.csv: Fixation model CSV for ID1 (cumulativeScoreAdd.csv).
+- human-foraging-data-analysis/fixation model/ID1/cumulativeScoreChance.csv: Fixation model CSV for ID1 (cumulativeScoreChance.csv).
+- human-foraging-data-analysis/fixation model/ID1/cumulativeScorePopularity.csv: Fixation model CSV for ID1 (cumulativeScorePopularity.csv).
+- human-foraging-data-analysis/fixation model/ID1/cumulativeScoreValue.csv: Fixation model CSV for ID1 (cumulativeScoreValue.csv).
+- human-foraging-data-analysis/fixation model/ID1/fixationPositionX.csv: Fixation model CSV for ID1 (fixationPositionX.csv).
+- human-foraging-data-analysis/fixation model/ID1/fixationPositionXnoecc.csv: Fixation model CSV for ID1 (fixationPositionXnoecc.csv).
+- human-foraging-data-analysis/fixation model/ID1/fixationPositionY.csv: Fixation model CSV for ID1 (fixationPositionY.csv).
+- human-foraging-data-analysis/fixation model/ID1/fixationPositionYnoecc.csv: Fixation model CSV for ID1 (fixationPositionYnoecc.csv).
+- human-foraging-data-analysis/fixation model/ID1/onscreenPercentage.csv: Fixation model CSV for ID1 (onscreenPercentage.csv).
+- human-foraging-data-analysis/fixation model/ID1/score.csv: Fixation model CSV for ID1 (score.csv).
+- human-foraging-data-analysis/fixation model/ID2/clickDistribution.csv: Fixation model CSV for ID2 (clickDistribution.csv).
+- human-foraging-data-analysis/fixation model/ID2/clickPercentage.csv: Fixation model CSV for ID2 (clickPercentage.csv).
+- human-foraging-data-analysis/fixation model/ID2/clickPositionX.csv: Fixation model CSV for ID2 (clickPositionX.csv).
+- human-foraging-data-analysis/fixation model/ID2/clickPositionXnoecc.csv: Fixation model CSV for ID2 (clickPositionXnoecc.csv).
+- human-foraging-data-analysis/fixation model/ID2/clickPositionY.csv: Fixation model CSV for ID2 (clickPositionY.csv).
+- human-foraging-data-analysis/fixation model/ID2/clickPositionYnoecc.csv: Fixation model CSV for ID2 (clickPositionYnoecc.csv).
+- human-foraging-data-analysis/fixation model/ID2/clickRatio.csv: Fixation model CSV for ID2 (clickRatio.csv).
+- human-foraging-data-analysis/fixation model/ID2/clickRation.csv: Fixation model CSV for ID2 (clickRation.csv).
+- human-foraging-data-analysis/fixation model/ID2/cumulativeScore.csv: Fixation model CSV for ID2 (cumulativeScore.csv).
+- human-foraging-data-analysis/fixation model/ID2/cumulativeScoreAdd.csv: Fixation model CSV for ID2 (cumulativeScoreAdd.csv).
+- human-foraging-data-analysis/fixation model/ID2/cumulativeScoreChance.csv: Fixation model CSV for ID2 (cumulativeScoreChance.csv).
+- human-foraging-data-analysis/fixation model/ID2/cumulativeScorePopularity.csv: Fixation model CSV for ID2 (cumulativeScorePopularity.csv).
+- human-foraging-data-analysis/fixation model/ID2/cumulativeScoreValue.csv: Fixation model CSV for ID2 (cumulativeScoreValue.csv).
+- human-foraging-data-analysis/fixation model/ID2/fixationPositionX.csv: Fixation model CSV for ID2 (fixationPositionX.csv).
+- human-foraging-data-analysis/fixation model/ID2/fixationPositionXnoecc.csv: Fixation model CSV for ID2 (fixationPositionXnoecc.csv).
+- human-foraging-data-analysis/fixation model/ID2/fixationPositionY.csv: Fixation model CSV for ID2 (fixationPositionY.csv).
+- human-foraging-data-analysis/fixation model/ID2/fixationPositionYnoecc.csv: Fixation model CSV for ID2 (fixationPositionYnoecc.csv).
+- human-foraging-data-analysis/fixation model/ID2/onscreenPercentage.csv: Fixation model CSV for ID2 (onscreenPercentage.csv).
+- human-foraging-data-analysis/fixation model/ID2/score.csv: Fixation model CSV for ID2 (score.csv).
+- human-foraging-data-analysis/fixation model/OOD1/clickDistribution.csv: Fixation model CSV for OOD1 (clickDistribution.csv).
+- human-foraging-data-analysis/fixation model/OOD1/clickPercentage.csv: Fixation model CSV for OOD1 (clickPercentage.csv).
+- human-foraging-data-analysis/fixation model/OOD1/clickPositionX.csv: Fixation model CSV for OOD1 (clickPositionX.csv).
+- human-foraging-data-analysis/fixation model/OOD1/clickPositionXnoecc.csv: Fixation model CSV for OOD1 (clickPositionXnoecc.csv).
+- human-foraging-data-analysis/fixation model/OOD1/clickPositionY.csv: Fixation model CSV for OOD1 (clickPositionY.csv).
+- human-foraging-data-analysis/fixation model/OOD1/clickPositionYnoecc.csv: Fixation model CSV for OOD1 (clickPositionYnoecc.csv).
+- human-foraging-data-analysis/fixation model/OOD1/clickRatio.csv: Fixation model CSV for OOD1 (clickRatio.csv).
+- human-foraging-data-analysis/fixation model/OOD1/clickRation.csv: Fixation model CSV for OOD1 (clickRation.csv).
+- human-foraging-data-analysis/fixation model/OOD1/cumulativeScore.csv: Fixation model CSV for OOD1 (cumulativeScore.csv).
+- human-foraging-data-analysis/fixation model/OOD1/cumulativeScoreAdd.csv: Fixation model CSV for OOD1 (cumulativeScoreAdd.csv).
+- human-foraging-data-analysis/fixation model/OOD1/cumulativeScoreChance.csv: Fixation model CSV for OOD1 (cumulativeScoreChance.csv).
+- human-foraging-data-analysis/fixation model/OOD1/cumulativeScorePopularity.csv: Fixation model CSV for OOD1 (cumulativeScorePopularity.csv).
+- human-foraging-data-analysis/fixation model/OOD1/cumulativeScoreValue.csv: Fixation model CSV for OOD1 (cumulativeScoreValue.csv).
+- human-foraging-data-analysis/fixation model/OOD1/fixationPosition.csv: Fixation model CSV for OOD1 (fixationPosition.csv).
+- human-foraging-data-analysis/fixation model/OOD1/fixationPositionX.csv: Fixation model CSV for OOD1 (fixationPositionX.csv).
+- human-foraging-data-analysis/fixation model/OOD1/fixationPositionXnoecc.csv: Fixation model CSV for OOD1 (fixationPositionXnoecc.csv).
+- human-foraging-data-analysis/fixation model/OOD1/fixationPositionY.csv: Fixation model CSV for OOD1 (fixationPositionY.csv).
+- human-foraging-data-analysis/fixation model/OOD1/fixationPositionYnoecc.csv: Fixation model CSV for OOD1 (fixationPositionYnoecc.csv).
+- human-foraging-data-analysis/fixation model/OOD1/onscreenPercentage.csv: Fixation model CSV for OOD1 (onscreenPercentage.csv).
+- human-foraging-data-analysis/fixation model/OOD1/score.csv: Fixation model CSV for OOD1 (score.csv).
+- human-foraging-data-analysis/fixationsaccade.mat: MATLAB data file (fixationsaccade.mat).
+- human-foraging-data-analysis/get_AllHumanData.m: MATLAB script to load all human data sources.
+- human-foraging-data-analysis/humanScore.mat: MATLAB data file (humanScore.mat).
+- human-foraging-data-analysis/modelFixationlist.mat: MATLAB data file (modelFixationlist.mat).
+- human-foraging-data-analysis/modelFixationlistNoecc.mat: MATLAB data file (modelFixationlistNoecc.mat).
+- human-foraging-data-analysis/modelRadiusScoreId1.mat: MATLAB data file (modelRadiusScoreId1.mat).
+- human-foraging-data-analysis/modelScore.mat: MATLAB data file (modelScore.mat).
+- human-foraging-data-analysis/npy2csv.ipynb: Notebook to convert .npy outputs to .csv for analysis.
+- human-foraging-data-analysis/plot_ClickBiasRatio.m: MATLAB plotting script (plot_ClickBiasRatio.m).
+- human-foraging-data-analysis/plot_cumulativeScore.m: MATLAB plotting script (plot_cumulativeScore.m).
+- human-foraging-data-analysis/plot_duration.m: MATLAB plotting script (plot_duration.m).
+- human-foraging-data-analysis/plot_saccade.m: MATLAB plotting script (plot_saccade.m).
+- human-foraging-data-analysis/plot_spyder.m: MATLAB plotting script (plot_spyder.m).
+- human-foraging-data-analysis/preprocess.m: MATLAB preprocessing pipeline for raw data.
+- human-foraging-data-analysis/process.m: MATLAB processing pipeline for analysis metrics.
+- human-foraging-data-analysis/radiu_score_anova.m: MATLAB ANOVA analysis for radius score.
+- human-foraging-data-analysis/readEDF.m: MATLAB reader for EDF eye-tracking files.
+- human-foraging-data-analysis/structfind.m: MATLAB utility for locating structure fields.
+- human-foraging-data-analysis/totalClickCount/totalClickCountid1.mat: MATLAB data file (totalClickCountid1.mat).
+- human-foraging-data-analysis/totalClickCount/totalClickCountid2.mat: MATLAB data file (totalClickCountid2.mat).
+- human-foraging-data-analysis/totalClickCount/totalClickCountood1.mat: MATLAB data file (totalClickCountood1.mat).
+- human-foraging-data-analysis/totalOnsreenCount/totalOnscreenCountIid2.mat: MATLAB data file (totalOnscreenCountIid2.mat).
+- human-foraging-data-analysis/totalOnsreenCount/totalOnscreenCountid1.mat: MATLAB data file (totalOnscreenCountid1.mat).
+- human-foraging-data-analysis/totalOnsreenCount/totalOnscreenCountood1.mat: MATLAB data file (totalOnscreenCountood1.mat).
+- human-foraging-data-analysis/totalclicklistid1.mat: MATLAB data file (totalclicklistid1.mat).
+- human-foraging-data-analysis/totalclicklistid2.mat: MATLAB data file (totalclicklistid2.mat).
+- human-foraging-data-analysis/totalclicklistood1.mat: MATLAB data file (totalclicklistood1.mat).
+- human_fixations.gif: Animation showing human fixations.
+- model_fixations.gif: Animation showing model fixations.
+- oodSpyder.jpg: Figure asset for OOD spider plot.
+- saccadeSize.jpg: Figure asset for saccade size results.
+- scanpath_animation.gif: Animation showing scanpath example.
+- second-training-stage/TestLargeECCOutOfDomain.py: Stage 2 test or evaluation script (TestLargeECCOutOfDomain.py).
+- second-training-stage/TestLargeECCOutOfDomainShuffle.py: Stage 2 test or evaluation script (TestLargeECCOutOfDomainShuffle.py).
+- second-training-stage/TestLargePPOOutOfDomain.py: Stage 2 test or evaluation script (TestLargePPOOutOfDomain.py).
+- second-training-stage/TestLargePPOOutOfDomainShuffle.py: Stage 2 test or evaluation script (TestLargePPOOutOfDomainShuffle.py).
+- second-training-stage/core/agent.py: Stage 2 agent logic for training and evaluation.
+- second-training-stage/core/eye.py: Stage 2 eye movement or foveation model.
+- second-training-stage/core/logger.py: Stage 2 logging utilities for training runs.
+- second-training-stage/data/__init__.py: Stage 2 Python module (__init__.py).
+- second-training-stage/data/model/__init__.py: Stage 2 Python module (__init__.py).
+- second-training-stage/data/model/ablation/__init__.py: Stage 2 Python module (__init__.py).
+- second-training-stage/data/model/fine-tune-look-twice/__init__.py: Stage 2 Python module (__init__.py).
+- second-training-stage/environment.yml: Stage 2 file (environment.yml).
+- second-training-stage/readme.md: Stage 2 training/testing instructions.
+- second-training-stage/runIterativeTrainIOR-noecc.py: Stage 2 Python module (runIterativeTrainIOR-noecc.py).
+- second-training-stage/runIterativeTrainIOR.py: Stage 2 Python module (runIterativeTrainIOR.py).
+- second-training-stage/runIterativeTrainIORValEm.py: Stage 2 Python module (runIterativeTrainIORValEm.py).
+- second-training-stage/runIterativeTrainIResNet.py: Stage 2 Python module (runIterativeTrainIResNet.py).
+- second-training-stage/runSecondStageTrain.sh: Stage 2 shell script to run training or evaluation (runSecondStageTrain.sh).
+- second-training-stage/runTestAblationBC.py: Stage 2 Python module (runTestAblationBC.py).
+- second-training-stage/runTestAblationPerMod.py: Stage 2 Python module (runTestAblationPerMod.py).
+- second-training-stage/runTestAblationResNet.py: Stage 2 Python module (runTestAblationResNet.py).
+- second-training-stage/runTestAblationValEm.py: Stage 2 Python module (runTestAblationValEm.py).
+- second-training-stage/runTestDQN.py: Stage 2 Python module (runTestDQN.py).
+- second-training-stage/runTestIterativeTrain.py: Stage 2 Python module (runTestIterativeTrain.py).
+- second-training-stage/run_dqn_train.py: Stage 2 Python module (run_dqn_train.py).
+- second-training-stage/scanpath_output_300ppi.png: Stage 2 file (scanpath_output_300ppi.png).
+- second-training-stage/test_ablation_bc.sh: Stage 2 shell script to run training or evaluation (test_ablation_bc.sh).
+- second-training-stage/test_ablation_restnet.sh: Stage 2 shell script to run training or evaluation (test_ablation_restnet.sh).
+- second-training-stage/test_ablation_valem.sh: Stage 2 shell script to run training or evaluation (test_ablation_valem.sh).
+- second-training-stage/test_ablation_woa.sh: Stage 2 shell script to run training or evaluation (test_ablation_woa.sh).
+- second-training-stage/test_fixation_model.py: Stage 2 Python module (test_fixation_model.py).
+- second-training-stage/test_full_vf.sh: Stage 2 shell script to run training or evaluation (test_full_vf.sh).
+- second-training-stage/utils/baseconfig.yml: Stage 2 base configuration (YAML).
+- second-training-stage/utils/config.yml: Stage 2 training configuration (YAML).
+- second-training-stage/utils/dqn_memory.py: Stage 2 DQN memory buffer helpers.
+- second-training-stage/utils/ecc_net.py: Stage 2 eccentricity network module.
+- second-training-stage/utils/ecc_pooling.py: Stage 2 eccentricity pooling/foveation utilities.
+- second-training-stage/utils/gen_ppo_memory.py: Stage 2 PPO memory buffer generation helpers.
+- second-training-stage/utils/generate_mmcovs.py: Stage 2 stimulus covariance generation utilities.
+- second-training-stage/utils/get_attentionmap.py: Stage 2 attention map generation utilities.
+- second-training-stage/utils/learn_utils.py: Stage 2 learning utilities for training and logging.
+- second-training-stage/utils/models/anotherFixationModel.py: Stage 2 alternative fixation model implementation.
+- second-training-stage/utils/models/clickModel.py: Stage 2 click decision model.
+- second-training-stage/utils/models/clickModelAblation.py: Stage 2 click model ablation variant.
+- second-training-stage/utils/models/dqn.py: Stage 2 DQN model implementation.
+- second-training-stage/utils/models/fixationModel.py: Stage 2 fixation model.
+- second-training-stage/utils/models/fixationModelAblation.py: Stage 2 fixation model ablation variant.
+- second-training-stage/utils/positionalencoding2d.py: Stage 2 2D positional encoding implementation.
+- second-training-stage/utils/test_utils.py: Stage 2 testing helper utilities.
+- second-training-stage/visual_foraging_gym/__init__.py: Stage 2 gym package initializer.
+- second-training-stage/visual_foraging_gym/envs/HybridForagingFixationTest.py: Stage 2 environment definition (HybridForagingFixationTest.py).
+- second-training-stage/visual_foraging_gym/envs/HybridForagingTest.py: Stage 2 environment definition (HybridForagingTest.py).
+- second-training-stage/visual_foraging_gym/envs/LargeHybridForaging.py: Stage 2 environment definition (LargeHybridForaging.py).
+- second-training-stage/visual_foraging_gym/envs/LargeHybridForagingFixedImage.py: Stage 2 environment definition (LargeHybridForagingFixedImage.py).
+- second-training-stage/visual_foraging_gym/envs/LargeHybridForagingFixedImageTest.py: Stage 2 environment definition (LargeHybridForagingFixedImageTest.py).
+- second-training-stage/visual_foraging_gym/envs/LargeHybridForagingFixedImageUnified.py: Stage 2 environment definition (LargeHybridForagingFixedImageUnified.py).
+- second-training-stage/visual_foraging_gym/envs/LargeHybridForagingTest.py: Stage 2 environment definition (LargeHybridForagingTest.py).
+- second-training-stage/visual_foraging_gym/envs/LargeHybridForagingUnified.py: Stage 2 environment definition (LargeHybridForagingUnified.py).
+- second-training-stage/visual_foraging_gym/envs/LargeHybridForagingValueAugmentation.py: Stage 2 environment definition (LargeHybridForagingValueAugmentation.py).
+- second-training-stage/visual_foraging_gym/envs/__init__.py: Stage 2 gym package initializer.
+- second-training-stage/visual_foraging_gym/envs/click-envs/HybridForagingPilote.py: Stage 2 environment definition (HybridForagingPilote.py).
+- second-training-stage/visual_foraging_gym/envs/click-envs/HybridForagingTest.py: Stage 2 environment definition (HybridForagingTest.py).
+- second-training-stage/visual_foraging_gym/envs/click-envs/HybridForagingTestOnHS.py: Stage 2 environment definition (HybridForagingTestOnHS.py).
+- second-training-stage/visual_foraging_gym/envs/click-envs/HybridForagingTrain.py: Stage 2 environment definition (HybridForagingTrain.py).
+- second-training-stage/visual_foraging_gym/envs/env_config.yml: Stage 2 environment configuration (YAML).
+- second-training-stage/visual_foraging_gym/envs/grid_render_objects.py: Stage 2 rendering helpers for grid objects.
+- second-training-stage/visual_foraging_gym/envs/large_env_config.yml: Stage 2 environment configuration (YAML).
+- second-training-stage/visual_foraging_gym/envs/split_images.py: Stage 2 utility to split images for environment tiles.
+- target_combination.png: Figure showing target combination example.
+- visual-forager-main.zip: Original project archive used as reference input.
+- docs/FILE_CATALOG.md: This file: per-file explanation for the repository.
